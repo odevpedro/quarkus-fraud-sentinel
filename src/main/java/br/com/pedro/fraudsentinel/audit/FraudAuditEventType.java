@@ -1,0 +1,12 @@
+package br.com.pedro.fraudsentinel.audit;
+
+public enum FraudAuditEventType {
+    TRANSACTION_RECEIVED,
+    CUSTOMER_PROFILE_LOADED,
+    RECENT_TRANSACTIONS_CHECKED,
+    FRAUD_RULE_EXECUTED,
+    RISK_SCORE_CALCULATED,
+    DECISION_TAKEN,
+    EVENT_PUBLISHED,
+    ANALYSIS_FAILED
+}
